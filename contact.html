@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contact Discover Dhaka with your enquiry."
+    />
+    <title>Contact | Discover Dhaka</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">D</span
+          ><span>Discover <strong>Dhaka</strong></span></a
+        ><button
+          class="menu-toggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="attractions.html">Attractions</a
+          ><a href="favourites.html"
+            >My Favourites
+            <span class="nav-count" data-favourite-count>0</span></a
+          ><a href="about.html">About</a
+          ><a class="active" href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+          <h1>Get in <span>touch</span></h1>
+          <p>
+            Have a question or suggestion about exploring Dhaka? Send a message.
+          </p>
+        </div>
+      </section>
+      <section class="section container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow">CONTACT THE GUIDE</p>
+          <h2>Let's talk about Dhaka.</h2>
+          <p>
+            Use the enquiry form to share a question, suggest a place or tell us
+            what information would help visitors plan their trip.
+          </p>
+          <div class="contact-note">
+            <strong>Note</strong>
+            <p>
+              We aim to respond in 3-5 business days.             </p>
+          </div>
+        </div>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Your name</label
+            ><input
+              type="text"
+              id="name"
+              name="name"
+              autocomplete="name"
+              required
+              minlength="2"
+              placeholder="Enter your name"
+            /><small class="field-error" id="name-error"></small>
+          </div>
+          <div class="form-row">
+            <label for="email">Email address</label
+            ><input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              required
+              placeholder="you@example.com"
+            /><small class="field-error" id="email-error"></small>
+          </div>
+          <div class="form-row">
+            <label for="subject">Subject</label
+            ><select id="subject" name="subject" required>
+              <option value="">Choose a subject</option>
+              <option>Attraction information</option>
+              <option>Travel suggestion</option>
+              <option>Website feedback</option>
+              <option>Other enquiry</option></select
+            ><small class="field-error" id="subject-error"></small>
+          </div>
+          <div class="form-row">
+            <label for="message">Your message</label
+            ><textarea
+              id="message"
+              name="message"
+              rows="5"
+              required
+              minlength="10"
+              placeholder="How can we help?"
+            ></textarea
+            ><small class="field-error" id="message-error"></small>
+          </div>
+          <button class="btn btn-primary" type="submit">Submit enquiry</button>
+          <p
+            id="form-feedback"
+            class="form-feedback"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand brand-footer" href="index.html"
+          ><span class="brand-mark">D</span
+          ><span>Discover <strong>Dhaka</strong></span></a
+        >
+        <p>Explore the history, culture and energy of Bangladesh's capital.</p>
+        <div class="footer-links">
+          <a href="attractions.html">Attractions</a
+          ><a href="about.html">About</a><a href="contact.html">Contact</a>
+        </div>
+        <small
+          >© <span data-year></span> Discover Dhaka.
+      </div>
+    </footer>
+  </body>
+</html>
